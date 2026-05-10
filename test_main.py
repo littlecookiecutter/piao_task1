@@ -1,4 +1,7 @@
-from main import hello
+from main import hello, calculate
 
-def test_hello_default():
+def test_hello():
     assert hello() == "Hi, world"
+
+def test_calculate():
+    assert calculate(2, 3) == 5
