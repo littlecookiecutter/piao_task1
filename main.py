@@ -5,3 +5,6 @@ def hello(name="world"):
 
 def goodbye():
     return "Goodbye!"
+
+def welcome():
+    return "Welcome!"
