@@ -1,5 +1,7 @@
 def hello(name="world"):
+    if not name:
+        return "Hello, stranger!"
     return f"Hi, {name}"
 
-if __name__ == "__main__":
-    print(hello())
+def goodbye():
+    return "Goodbye!"
