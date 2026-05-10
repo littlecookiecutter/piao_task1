@@ -1,6 +1,6 @@
 def hello(name="world"):
-    return f"Hello, {name}"
+    return f"Hi there, {name}"
 
 if __name__ == "__main__":
     print(hello())
-    print("Task4 branch")
+    print("Feature conflict branch")
