@@ -1,5 +1,5 @@
 def hello(name="world"):
-    if not name:
+    if not name or name.strip() == "":
         return "Hello, stranger!"
     return f"Hi, {name}"
 
